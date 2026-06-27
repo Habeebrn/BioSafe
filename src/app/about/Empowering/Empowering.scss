@@ -1,0 +1,143 @@
+.empowering-section {
+  width: 100%;
+  // padding: 80px 5%;
+  padding: 5% 5% 5% 0;
+
+  background: #f4f4f4;
+  display: flex;
+  justify-content: center;
+}
+
+.empowering-card {
+  width: 100%;
+  // max-width: 1150px;
+  background: linear-gradient(135deg, #2f968d, #24978d);
+  // border-radius: 40px;
+  border-radius: 0px 80px 80px 0px;
+  padding: 55px 60px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+
+  overflow: hidden;
+  position: relative;
+}
+
+/* LEFT SIDE */
+.content-side {
+  width: 48%;
+  color: white;
+  z-index: 2;
+
+  h2 {
+    font-size: clamp(2rem, 3vw, 3.6rem);
+    line-height: 1.1;
+    font-weight: 600;
+    margin-bottom: 28px;
+  }
+
+  p {
+    font-size: clamp(0.92rem, 1vw, 1.05rem);
+    line-height: 1.8;
+    color: rgba(255, 255, 255, 0.92);
+    // max-width: 520px;
+  }
+}
+
+/* RIGHT SIDE */
+.image-side {
+  width: 42%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  img {
+    width: 100%;
+    max-width: 420px;
+    border-radius: 6px;
+    object-fit: cover;
+    display: block;
+  }
+}
+
+/* =========================
+   TABLET
+========================= */
+@media (max-width: 992px) {
+  .empowering-card {
+    padding: 45px 35px;
+    gap: 35px;
+  }
+
+  .content-side {
+    width: 52%;
+  }
+
+  .image-side {
+    width: 40%;
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+@media (max-width: 768px) {
+  .empowering-card {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 25px;
+    border-radius: 30px;
+  }
+
+  .content-side,
+  .image-side {
+    width: 100%;
+  }
+
+  .content-side {
+    h2 {
+      font-size: clamp(1.8rem, 7vw, 2.8rem);
+      margin-bottom: 20px;
+    }
+
+    p {
+      max-width: 100%;
+      font-size: 0.95rem;
+      line-height: 1.7;
+    }
+  }
+
+  .image-side {
+    img {
+      max-width: 100%;
+    }
+  }
+}
+
+/* =========================
+   SMALL MOBILE
+========================= */
+@media (max-width: 430px) {
+  .empowering-section {
+    padding: 60px 4%;
+  }
+
+  .empowering-card {
+    padding: 30px 20px;
+    border-radius: 24px;
+  }
+
+  .content-side {
+    h2 {
+      font-size: 1.9rem;
+      line-height: 1.15;
+    }
+
+    p {
+      font-size: 0.88rem;
+      line-height: 1.6;
+    }
+  }
+}

@@ -1,0 +1,143 @@
+.about-hero-section {
+  position: relative;
+  min-height: 700px;
+  width: 100%;
+  padding: 0 5% 135px 5%; // Padding on sides for the card, but not for the line
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden; // Prevents horizontal scroll from the 100vw line
+  
+background: linear-gradient(135deg, #4eb1a5 0%, #2b8c8236 100%), url(/images/aboutheroimg.png) center / cover no-repeat;
+
+
+
+  @media (max-width: 768px) {
+
+      min-height: 0;
+
+  }
+
+  .about-hero-container {
+    max-width: 1400px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .about-header-wrapper {
+    width: 100vw; // Force the wrapper to be full screen width
+    position: relative;
+    margin-bottom: 80px;
+    display: flex;
+    justify-content: center;
+
+    .line-container {
+      position: relative;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      .full-width-line {
+        width: 100%;
+        height: auto;
+        display: block;
+        object-fit: fill; // Ensures it stretches to the very edges
+
+
+          @media (max-width: 1049px) {
+
+            margin-top: 14px;
+
+
+          }
+
+          
+ 
+
+
+      }
+
+      .about-label {
+        position: absolute;
+       top: 25px; // Adjust this value to nudge the text up or down into the notch
+        color: #fff;
+        font-size: 1.3rem;
+        font-weight: 600;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        z-index: 5;
+
+
+        
+            @media (max-width: 681px) {
+
+     top: 64px;
+  }
+
+              @media (max-width: 536px) {
+
+     top: 53px;
+  }
+
+                @media (max-width: 480px) {
+
+     font-size: 1rem;
+  }
+
+                 @media (max-width: 390px) {
+
+     top: 46px;
+  }
+
+
+      }
+    }
+  }
+
+  .about-hero-card {
+    background: #ffffff;
+   padding: 58px 74px;
+    border-radius: 35px; // Large rounded corners as per screenshot
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+    width: 100%;
+    max-width: 1100px;
+    z-index: 2;
+
+    h1 {
+      font-size: clamp(2.5rem, 3.5vw, 3rem);
+      color: #2d8c82;
+      font-weight: 600;
+      margin-bottom: 25px;
+    }
+
+    p {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #444;
+
+      strong {
+        color: #000;
+        font-weight: 700;
+      }
+    }
+  }
+
+  @media (max-width: 768px) {
+    padding-bottom: 60px;
+    
+    .about-header-wrapper {
+        margin-bottom: 40px;
+        .about-label { font-size: 0.9rem; }
+    }
+
+    .about-hero-card {
+      padding: 40px 25px;
+      border-radius: 20px;
+      h1 { font-size: 2rem; }
+      p { font-size: 1rem; line-height: 1.6; }
+    }
+  }
+}

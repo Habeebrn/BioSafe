@@ -1,0 +1,129 @@
+// .service-detail-section {
+//   // padding: 0px 5%!important;
+//   background-color: #fff;
+//   // background-color: #444;
+//   // overflow: hidden;
+//   width: 100%;
+
+//   .container {
+//     // max-width: 1200px;
+//     // margin: 0 auto;
+//     width: 100%;
+//     display: flex;
+//     align-items: center;
+//     justify-content: space-between;
+//     gap: 40px;
+//     background-color: #2b9d8f;
+//   }
+
+//   .content-side {
+//     flex: 1;
+//     // width: 50%;
+//     background-color: #fff;
+
+//     h2 {
+//       font-size: clamp(2rem, 3vw, 3rem);
+//       color: #2b9d8f;
+//       line-height: 1.1;
+//       margin-bottom: 30px;
+//       font-weight: 600;
+//     }
+
+//     p {
+//       font-size: 1.05rem;
+//       color: #444;
+//       line-height: 1.7;
+//       margin-bottom: 35px;
+//       max-width: 550px;
+//     }
+
+//     .view-more-btn {
+//       background: transparent;
+//       border: 1px solid #2b9d8f;
+//       color: #2b9d8f;
+//       padding: 10px 25px;
+//       border-radius: 4px;
+//       font-weight: 500;
+//       cursor: pointer;
+//       transition: all 0.3s ease;
+
+//       &:hover {
+//         background: #2b9d8f;
+//         color: #fff;
+//       }
+//     }
+//   }
+
+//   .visual-side {
+//     flex: 1;
+//     position: relative;
+//     display: flex;
+//     justify-content: center;
+//     align-items: center;
+//     min-height: 500px;
+
+//     .net-background {
+//       position: absolute;
+//       width: 120%; // Makes it slightly larger than the shield
+//       z-index: 1;
+//       opacity: 0.4;
+//       pointer-events: none;
+
+//       img {
+//         width: 100%;
+//         height: auto;
+//       }
+//     }
+
+//     .shield-container {
+//       position: relative;
+//       z-index: 2;
+//       width: 100%;
+//       max-width: 350px;
+
+//     //   .shield-border {
+//     //     background: #2b9d8f; // The teal border color
+//     //     padding: 15px; // Width of the border
+//     //     // Modern shield clip-path
+//     //     clip-path: polygon(50% 0%, 100% 15%, 100% 75%, 50% 100%, 0% 75%, 0% 15%);
+//     //     display: flex;
+//     //     justify-content: center;
+//     //     align-items: center;
+//     //   }
+
+//       .shield-inner {
+//         // width: 100%;
+//         // height: 100%;
+//         // background: #fff;
+//         // clip-path: polygon(50% 0%, 100% 15%, 100% 75%, 50% 100%, 0% 75%, 0% 15%);
+//         // overflow: hidden;
+
+//         .main-service-img {
+//           width: 100%;
+//           height: 100%;
+//           object-fit: cover;
+//           display: block;
+//           transform: scale(1.1); // Slight scale to ensure no gaps
+//         }
+//       }
+//     }
+//   }
+
+//   // Responsive logic
+//   @media (max-width: 992px) {
+//     .container {
+//       flex-direction: column;
+//       text-align: center;
+//     }
+
+//     .content-side p {
+//       margin-left: auto;
+//       margin-right: auto;
+//     }
+
+//     .visual-side {
+//       width: 100%;
+//       min-height: 400px;
+//     }
+//   }
+// }

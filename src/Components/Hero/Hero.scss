@@ -1,0 +1,277 @@
+.hero-section {
+  position: relative;
+  min-height: 500px;
+  height: 70vh;
+  // background: linear-gradient(105deg, #028e9b 30%, #a4e4e1 100%);
+  background-image: url("/images/heroIMG.jpeg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+
+
+  .hero-container {
+    // max-width: 1400px;
+    margin: 0 auto;
+    width: 100%;
+    // padding: 0 5%;
+    margin-left: 124px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+
+      @media (max-width: 768px) {
+        text-align: left;
+         margin-left: 53px;
+  }
+
+        @media (max-width: 480px) {
+                margin-left: 32px;
+  }
+
+          @media (max-width: 390px) {
+                margin-left: 20px;
+  }
+
+
+
+
+  }
+
+  .hero-content {
+    // flex: 1;
+    width: 50%;
+    z-index: 2;
+    // color: #fff;
+    // color: #028e9b;
+
+    
+      @media (max-width: 768px) {
+        width: 100%;
+  }
+
+
+
+
+  .welcome-badge {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 50px;
+  overflow: hidden;
+  border: 3px solid #ffffff;
+
+  font-weight: 700;
+  font-size: 0.8rem;
+  margin-bottom: 20px;
+
+  .badge-left {
+    background: #ffffff;
+    color: #24978d;
+    padding: 12px 18px;
+  }
+
+  .badge-right {
+    background: #24978d;
+    color: #ffffff;
+    padding: 12px 18px;
+  }
+
+  @media (max-width: 390px) {
+    font-size: 0.6rem;
+    margin-bottom: 15px;
+
+    .badge-left,
+    .badge-right {
+      padding: 9px 12px;
+    }
+  }
+}
+
+
+    h1 {
+      font-size: clamp(2rem, 3vw, 4.5rem);
+      line-height: 1.1;
+      font-weight: 700;
+      width: 80%;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+       color: #ffffff !important;
+
+             @media (max-width: 768px) {
+        width: 100%;
+  }
+
+               @media (max-width: 390px) {
+        font-size: 1.9rem;
+  }
+
+
+
+    }
+  }
+
+  .hero_icon_section {
+
+    width: 50%;
+    display: flex;
+    justify-content: flex-end;
+    height: 100%;
+    position: relative;
+
+
+       @media (max-width: 768px) {
+          width: 100%;
+       }
+
+       
+       @media (max-width: 430px) {
+          justify-content: center;
+       }
+
+
+
+
+    .heroIconWrapper {
+      // width: 70%;
+    height: 70%;
+    display: flex;
+    align-items: flex-end;
+    justify-content: end;
+
+  @media (max-width: 768px) {
+        width: 20%;
+
+  }
+
+       @media (max-width: 390px) {
+                 width: 38% !important;
+  }
+
+
+      img {
+        width: 100%;
+        display: block;
+      }
+    }
+
+    .hero-image {
+      max-width: 100%;
+      height: auto;
+      object-fit: contain;
+      // Depending on your image transparency, you might need:
+      // mix-blend-mode: multiply; 
+    }
+  }
+
+  // Hexagon decorations
+  .hex-shape {
+    position: absolute;
+    border: 2px solid rgba(255,255,255,0.2);
+    width: 60px;
+    height: 60px;
+    clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);
+    
+    &.shape-1 { top: 20%; left: 35%; transform: rotate(15deg); }
+    &.shape-2 { bottom: 15%; left: 30%; width: 40px; height: 40px; }
+  }
+
+  @media (max-width: 768px) {
+    height: auto;
+    padding: 60px 0;
+    
+    .hero-container {
+      flex-direction: column;
+      
+    }
+
+    .hero-content {
+      margin-bottom: 40px;
+      // h1 { font-size: 2.5rem; }
+    }
+  }
+}
+
+
+  .decorationHero {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none; // Allows clicks to pass through to content
+   
+
+    img {
+      position: absolute;
+      width: 60px; // Adjust size
+      height: auto;
+      opacity: 0.7;
+    }
+
+    .Hero-decor-top-left {
+      top: 18%;
+      left: 6%;
+      // background-color: #9ef77b;
+    }
+
+
+    .Hero-decor-top-right {
+      top: 6%;
+      right: 5%;
+      z-index: 99;
+      // background-color: #a4e4e1;
+     
+    }
+
+
+
+    .Hero-decor-bottom {
+      bottom: 20%;
+      left: 50%;
+      z-index: 99;
+      // background-color: #008080;
+    }
+
+
+
+
+  }
+
+
+  .welcome-badge {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 50px;
+  overflow: hidden;
+  border: 3px solid #ffffff;
+
+  font-weight: 700;
+  font-size: 0.8rem;
+  margin-bottom: 20px;
+
+  .badge-left {
+    background: #ffffff;
+    color: #24978d;
+    padding: 11px 14px;
+
+  }
+
+  .badge-right {
+    background: #24978d;
+    color: #ffffff;
+    padding: 12px 18px;
+  }
+
+  @media (max-width: 390px) {
+    font-size: 0.6rem;
+    margin-bottom: 15px;
+
+    .badge-left,
+    .badge-right {
+      padding: 9px 12px;
+    }
+  }
+}

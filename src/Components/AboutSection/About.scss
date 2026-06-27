@@ -1,0 +1,173 @@
+.about-section {
+  padding: 125px 5%;
+  background-color: #fff;
+  display: flex;
+  justify-content: center;
+
+
+            @media (max-width: 390px) {
+                padding: 69px 5%;
+
+  }
+
+  .about-container {
+    // max-width: 1300px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+  }
+
+  .about-left {
+    flex: 1;
+
+    h2 {
+      font-size: 1.20rem;
+      font-weight: 600;
+      color: #111;
+      line-height: 1.4;
+      margin-bottom: 30px;
+    }
+
+    p {
+      font-size: 1.1rem;
+      color: #444;
+      line-height: 1.6;
+      margin-bottom: 40px;
+      max-width: 500px;
+    }
+
+    .btn-what-we-do {
+      background: transparent;
+      border: 1.5px solid #333;
+      padding: 12px 35px;
+      font-size: 1.2rem;
+      font-weight: 500;
+      border-radius: 50px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+
+      &:hover {
+        background: #028e9b;
+        color: #fff;
+        border-color: #028e9b;
+      }
+    }
+  }
+
+  .about-right {
+    flex: 1;
+
+    .green-card {
+      background: linear-gradient(135deg, #2d7a71 0%, #3ca093 100%);
+      padding: 50px;
+      border-radius: 20px 20px 20px 100px; // Key design element from screenshot
+      color: #fff;
+
+      h3 {
+        font-size: 1rem;
+        font-weight: 500;
+        line-height: 1.4;
+        margin-bottom: 20px;
+      }
+
+      .card-subtext {
+        font-size: 0.9rem;
+        opacity: 0.8;
+        line-height: 1.5;
+        margin-bottom: 40px;
+      }
+
+      .features-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 15px;
+
+        .feature-item {
+          background: #fff;
+          border-radius: 12px;
+          padding: 15px 10px;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          text-align: center;
+
+          // transition: transform 0.3s ease;
+           transition: transform 0.35s ease, color 0.35s ease;
+
+          &:hover {
+            // transform: translateY(-5px);
+          }
+
+           &:hover {
+    .icon-box,
+    span {
+      transform: translateY(-6px) scale(1.08);
+        // transform: translateY(-3px) scale(1.08);
+    }
+  }
+
+
+
+          .icon-box {
+            width: 50px;
+            height: 50px;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+             span {
+    transition: transform 0.35s ease;
+  }
+
+
+            img {
+              width: 100%;
+              height: auto;
+              object-fit: contain;
+              // If your icons are black, this makes them Biosafe Teal:
+              filter: invert(36%) sepia(84%) saturate(1518%) hue-rotate(145deg) brightness(92%) contrast(98%);
+            }
+          }
+
+          span {
+            color: #028e9b;
+            font-size: 0.75rem;
+            font-weight: 700;
+            line-height: 1.2;
+          }
+        }
+      }
+    }
+  }
+
+  // Responsive Design
+  @media (max-width: 1024px) {
+    .about-container {
+      flex-direction: column;
+      text-align: center;
+      gap: 40px;
+    }
+
+    .about-left p {
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .about-right .green-card {
+      padding: 30px;
+      border-radius: 20px 20px 20px 60px;
+
+                @media (max-width: 390px) {
+                border-radius: 16px 16px 16px 60px;
+  }
+    }
+  }
+
+  @media (max-width: 600px) {
+    .about-right .features-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+}

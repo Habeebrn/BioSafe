@@ -1,0 +1,89 @@
+// Variables
+$mint-bg: #f3f9f7; // Light green/mint background from image
+$primary-dark: #0a251c; // Deep green text
+$btn-green: #064e3b; // Solid forest green button
+$border-color: #064e3b;
+
+.contact-connect-section {
+  padding: 120px 20px;
+  background-color: $mint-bg;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  .connect-content {
+    .connect-title {
+      // Responsive font size: min 2rem, grows with screen, max 4.5rem
+      font-size: clamp(2rem, 6vw, 4.5rem);
+      color: #2b9d8f;
+      font-weight: 600;
+      line-height: 1.1;
+      margin-bottom: 20px;
+      letter-spacing: -0.02em;
+    }
+
+    .connect-subtitle {
+      // Responsive subtitle size
+      font-size: clamp(1rem, 1.5vw, 1.25rem);
+      color: $primary-dark;
+      opacity: 0.8;
+      max-width: 600px;
+      margin: 0 auto 40px;
+      line-height: 1.5;
+    }
+
+    .button-group {
+      display: flex;
+      gap: 16px;
+      justify-content: center;
+      align-items: center;
+
+      @media (max-width: 480px) {
+        flex-direction: column;
+        width: 100%;
+        
+        .btn {
+          width: 100%;
+          max-width: 280px;
+        }
+      }
+    }
+
+    .btn {
+      padding: 16px 32px;
+      font-size: 1.05rem;
+      font-weight: 600;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      outline: none;
+
+      &.btn-primary {
+        background-color: #22968c;
+        color: #ffffff;
+        border: none;
+
+        &:hover {
+          background-color: lighten($btn-green, 5%);
+        }
+      }
+
+      &.btn-secondary {
+        background-color: transparent;
+        color: #22968c;
+        border: 1px solid #22968c;
+
+        &:hover {
+          background-color: rgba($btn-green, 0.05);
+          border-color: $btn-green;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,240 @@
+// /* CorePoints.scss */
+
+// // Mixins for easier media queries
+// @mixin mobile { @media (max-width: 767px) { @content; } }
+// @mixin tablet { @media (min-width: 768px) and (max-width: 1024px) { @content; } }
+
+// .core-points-section {
+//   width: 100%;
+//   padding: 60px 0;
+//   background-color: #fdfdfd; // Very slight off-white for contrast
+//   overflow: hidden; // Necessary for exit animations/hover effects
+
+//   .section-container {
+//     max-width: 1400px;
+//     margin: 0 auto;
+//     padding: 0 5%; // Responsive side padding
+//   }
+
+//   .section-subtitle {
+//     text-align: center;
+//     color: #444;
+//     font-size: 1rem;
+//     line-height: 1.6;
+//     margin-bottom: 30px;
+//     font-weight: 500;
+//     max-width: 800px;
+//     margin-left: auto;
+//     margin-right: auto;
+
+//     @include mobile {
+//       font-size: 0.9rem;
+//       padding: 0 10px;
+//     }
+//   }
+
+//   .teal-header-bar {
+//     width: 100%;
+//     height: 250px;
+//     background-color: #008080; // Example teal color
+//     border-radius: 5px;
+//     margin-bottom: -5px; // Pulls cards up visually
+//     position: relative;
+//     z-index: 1;
+//   }
+
+//   .points-grid {
+//     display: grid;
+//     grid-template-columns: repeat(3, 1fr);
+//     gap: 30px;
+//     position: relative;
+//     z-index: 2; // Sits above teal bar
+
+//     @include tablet {
+//       gap: 20px;
+//     }
+
+//     @include mobile {
+//       grid-template-columns: 1fr; // Single column on mobile
+//       gap: 25px;
+//       padding: 0 15px;
+//     }
+//   }
+
+//   .point-card {
+//     background: #fff;
+//     border-radius: 20px;
+//     padding: 40px 30px;
+//     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+//     border: 1px solid #f0f0f0;
+//     text-align: center;
+//     display: flex;
+//     flex-direction: column;
+//     align-items: center;
+//     cursor: default;
+
+//     @include mobile {
+//       padding: 30px 20px;
+//     }
+
+//     .icon-wrapper {
+//       width: 80px;
+//       height: 80px;
+//       border-radius: 50%;
+//       background-color: #f0fafa; // Very light teal background
+//       display: flex;
+//       justify-content: center;
+//       align-items: center;
+//       margin-bottom: 25px;
+//       border: 2px solid rgba(0, 128, 128, 0.1);
+
+//       svg {
+//         font-size: 2.2rem;
+//         color: #008080;
+//       }
+//     }
+
+//     .card-title {
+//       font-size: 1.2rem;
+//       color: #333;
+//       margin-bottom: 20px;
+//       font-weight: 700;
+//       line-height: 1.3;
+//       min-height: 3.2em; // Ensures titles with differing lines stay aligned
+//       display: flex;
+//       align-items: center;
+//       justify-content: center;
+
+//       @include mobile {
+//         font-size: 1.1rem;
+//         min-height: auto;
+//       }
+//     }
+
+//     .card-description {
+//       font-size: 0.9rem;
+//       color: #666;
+//       line-height: 1.8;
+//       font-weight: 400;
+//       // Allow flex grow to push content down if needed
+//       flex-grow: 1;
+
+//       @include mobile {
+//         font-size: 0.85rem;
+//       }
+//     }
+//   }
+// }
+
+
+@mixin mobile { @media (max-width: 767px) { @content; } }
+@mixin tablet { @media (min-width: 768px) and (max-width: 1024px) { @content; } }
+
+.core-points-section {
+  width: 100%;
+  padding: 60px 0 100px; // Extra bottom padding for overlap space
+  background-color: #fdfdfd;
+
+  .section-container {
+    max-width: 1200px;
+    margin: 0 auto;
+   
+  }
+
+  .section-subtitle {
+    text-align: center;
+    color: #444;
+    margin-bottom: 40px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .teal-header-bar {
+    width: 100%;
+    height: 200px; // Height of the background "shelf"
+    background-color: #008080;
+    border-radius: 15px;
+    background-image: url("/images//corepointBox.png");
+    z-index: 1;
+    position: relative;
+  }
+
+  .points-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    position: relative;
+    z-index: 2; 
+    margin-top: -120px; // PULLS GRID ABOVE THE TEAL BAR
+    padding: 0 40px; // Padding inside the teal bar area
+
+    @include tablet {
+      gap: 20px;
+      padding: 0 20px;
+    }
+
+    @include mobile {
+      grid-template-columns: 1fr;
+      margin-top: -100px;
+      padding: 0 15px;
+    }
+  }
+
+  .point-card {
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 40px 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: all 0.3s ease; // Smooth transition for hover
+    border: 1px solid #eee;
+
+    // --- HOVER STATE ---
+    &:hover {
+      background-color: #008080; // Changes to Teal
+      transform: translateY(-5px);
+      
+      .card-title, .card-description {
+        color: #ffffff; // Contrast text
+      }
+
+      .icon-wrapper {
+        background-color: rgba(255, 255, 255, 0.2);
+        border-color: #ffffff;
+        svg { color: #ffffff; }
+      }
+    }
+
+    .icon-wrapper {
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      background-color: #f0fafa;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 0 auto 20px;
+      transition: all 0.3s ease;
+
+      svg {
+        font-size: 2rem;
+        color: #008080;
+      }
+    }
+
+    .card-title {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 15px;
+      transition: color 0.3s ease;
+    }
+
+    .card-description {
+      font-size: 0.9rem;
+      color: #666;
+      line-height: 1.6;
+      transition: color 0.3s ease;
+    }
+  }
+}

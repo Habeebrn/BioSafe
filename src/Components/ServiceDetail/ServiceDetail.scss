@@ -1,0 +1,218 @@
+.service-detail-section {
+  padding: 30px 10%;
+  background-color: #fff;
+  overflow: hidden;
+      display: flex;
+    flex-direction: column;
+    align-items: center;
+
+  .container {
+    // max-width: 1200px;
+    // margin: 0 auto;
+     width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    margin: 0;
+  }
+
+  .content-side {
+    // flex: 1;
+    width: 50%;
+
+
+      @media (max-width: 992px) {
+
+        width: 100%;
+
+      }
+
+    
+
+    h2 {
+      font-size: clamp(2rem, 3vw, 3rem);
+      color: #2b9d8f;
+      line-height: 1.1;
+      margin-bottom: 30px;
+      font-weight: 600;
+    }
+
+    p {
+      font-size: 1.05rem;
+      color: #444;
+      line-height: 1.7;
+      margin-bottom: 35px;
+      max-width: 550px;
+    }
+
+    .view-more-btn {
+      background: transparent;
+      border: 1px solid #2b9d8f;
+      color: #2b9d8f;
+      padding: 10px 25px;
+      border-radius: 4px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.3s ease;
+
+      &:hover {
+        background: #2b9d8f;
+        color: #fff;
+      }
+    }
+  }
+
+  .visual-side {
+    // flex: 1;
+    width: 50%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 500px;
+
+    .net-background {
+      position: absolute;
+      width: 120%; // Makes it slightly larger than the shield
+      z-index: 1;
+      opacity: 0.4;
+      pointer-events: none;
+
+      img {
+        width: 100%;
+        height: auto;
+      }
+    }
+
+    .shield-container {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      max-width: 350px;
+
+    //   .shield-border {
+    //     background: #2b9d8f; // The teal border color
+    //     padding: 15px; // Width of the border
+    //     // Modern shield clip-path
+    //     clip-path: polygon(50% 0%, 100% 15%, 100% 75%, 50% 100%, 0% 75%, 0% 15%);
+    //     display: flex;
+    //     justify-content: center;
+    //     align-items: center;
+    //   }
+
+      .shield-inner {
+        // width: 100%;
+        // height: 100%;
+        // background: #fff;
+        // clip-path: polygon(50% 0%, 100% 15%, 100% 75%, 50% 100%, 0% 75%, 0% 15%);
+        // overflow: hidden;
+
+        display: flex;
+    align-items: center;
+    justify-content: center;
+
+
+        .main-service-img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          display: block;
+          transform: scale(1.1); // Slight scale to ensure no gaps
+
+
+            @media (max-width: 1066px) {
+
+          width: 76%;
+
+        }
+
+
+        
+            @media (max-width: 480px) {
+
+          width: 66% !important;
+
+        }
+
+
+        }
+      }
+    }
+  }
+
+
+
+}
+
+@media (max-width: 992px) {
+  .service-detail-section {
+    padding: 50px 35px;
+
+
+    @media (max-width: 480px) {
+
+ padding: 50px 20px;
+
+    }
+
+    .container {
+      display: flex !important;
+      flex-direction: column !important;
+      align-items: center !important;
+      justify-content: center !important;
+      gap: 25px;
+      width: 100%;
+    }
+
+    /* IMAGE ALWAYS TOP */
+    .visual-side {
+      order: 1 !important;
+      width: 100% !important;
+      min-height: auto !important;
+      display: flex !important;
+      justify-content: center !important;
+      align-items: center !important;
+
+      .shield-container {
+        width: 100%;
+        max-width: 280px;
+      }
+
+      .main-service-img {
+        width: 100% !important;
+        height: auto;
+      }
+
+      .net-background {
+        width: 100%;
+      }
+    }
+
+    /* CONTENT ALWAYS BELOW */
+    .content-side {
+      order: 2 !important;
+      width: 100% !important;
+      text-align: center !important;
+
+      h2 {
+        font-size: 2rem;
+        margin-bottom: 18px;
+      }
+
+      p {
+        max-width: 100% !important;
+        margin: 0 auto 25px;
+        font-size: 1rem;
+        line-height: 1.6;
+      }
+
+      .view-more-btn {
+        margin: 0 auto;
+      }
+    }
+  }
+}
+
+
+

@@ -1,0 +1,119 @@
+.blog-section {
+  padding: 80px 5%;
+  background-color: #fff;
+  max-width: 1400px;
+  margin: 0 auto;
+
+  .section-header {
+    text-align: center;
+    margin-bottom: 50px;
+
+    .badge {
+      background-color: #e0f2f2;
+      color: #008080;
+      padding: 10px 25px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 1.1rem;
+    }
+  }
+
+  .blog-swiper {
+    padding-bottom: 50px !important; // Space for pagination dots
+    
+    .swiper-pagination-bullet-active {
+      background: #008080;
+    }
+  }
+
+  .blog-card {
+    background: #fff;
+    border: 1px solid #f0f0f0;
+    border-radius: 20px;
+    padding: 40px;
+    height: 100%;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+    display: flex;
+    flex-direction: column;
+
+    .card-main-title {
+      color: #349a9a;
+      font-size: 1rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      line-height: 1.4;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .card-main-desc {
+      color: #272525;
+      font-size: 0.95rem;
+      line-height: 1.6;
+      margin-bottom: 30px;
+      text-align: left;
+    }
+  }
+
+  .accordion-group {
+    border-top: 1px solid #f0f0f0;
+    margin-top: auto;
+  }
+
+  .accordion-item {
+    border-bottom: 1px solid #f0f0f0;
+
+    .accordion-header {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      padding: 15px 0;
+      background: none;
+      border: none;
+      cursor: pointer;
+      gap: 15px;
+
+      .icon-box {
+        width: 32px;
+        height: 32px;
+        background-color: #eff2fe; // Light lavender/blue from screenshot
+        border-radius: 8px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #008080;
+        transition: transform 0.3s ease;
+
+        &.open {
+          transform: rotate(180deg);
+        }
+      }
+
+      .accordion-title {
+        font-weight: 700;
+        color: #008080;
+        font-size: 0.95rem;
+      }
+    }
+
+    .accordion-content {
+      overflow: hidden;
+      p {
+        padding: 0 0 20px 47px;
+        color: #666;
+        font-size: 0.9rem;
+        line-height: 1.5;
+      }
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .blog-card {
+    padding: 25px;
+    
+    .card-main-title {
+      font-size: 0.9rem;
+    }
+  }
+}

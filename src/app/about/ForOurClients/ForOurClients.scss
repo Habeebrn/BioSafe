@@ -1,0 +1,460 @@
+
+
+// .for-clients-section {
+//   padding: 100px 5%;
+//   background-color: #fff;
+//   display: flex;
+//   justify-content: center;
+//   overflow: hidden;
+
+//   .container {
+//     max-width: 1200px;
+//     width: 100%;
+//     display: flex;
+//     flex-direction: column;
+//     align-items: center;
+//   }
+
+//   .section-header {
+//     margin-bottom: 60px;
+    
+//     .title-badge {
+//       border: 1.5px solid #2b8c82;
+//       color: #2b8c82;
+//       padding: 10px 40px;
+//       border-radius: 15px;
+//       font-size: 1.8rem;
+//       font-weight: 500;
+
+//       @media (max-width: 567px) {
+//         font-size: 1.2rem;
+//         border-radius: 11px;
+//         padding: 10px 18px;
+//       }
+
+//       @media (max-width: 400px) {
+//         font-size: 1rem;
+//         border-radius: 9px;
+//         padding: 9px 16px;
+//       }
+//     }
+//   }
+
+//   .clients-grid {
+//     display: grid;
+//     grid-template-columns: repeat(2, 1fr);
+//     gap: 30px;
+//     width: 100%;
+//     perspective: 1200px;
+
+//     .client-card {
+
+
+//             position: relative;
+//       background: linear-gradient(135deg, #328f84 0%, #247a70 100%);
+//       padding: 60px 50px 80px 140px; // Large left padding to clear the number
+//       border-radius: 50px;
+//       min-height: 325px;
+//       display: flex;
+//       align-items: center;
+//       overflow: hidden; // Critical for the half-cut effect
+//       box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+//       will-change: transform, opacity;
+
+
+
+
+//       @media (max-width: 571px) {
+//         // padding: 110px 30px 40px 30px !important; // Adjust spacing when contents collapse vertically
+//         // flex-direction: column;
+//         // align-items: flex-start;
+//         padding: 68px 30px 40px !important;;
+//       }
+
+//       @media (max-width: 571px) {
+//           min-height: 283px;
+
+//       }
+
+//       /* Exact Top-Left Layout Mapping for Contextual Icons */
+//       .card-icon-wrapper {
+//         position: absolute;
+//         top: 35px;
+//         left: 45px;
+//         width: 55px;
+//         height: 55px;
+//         border-radius: 50%;
+//         background: rgba(255, 255, 255, 0.12);
+//         display: flex;
+//         align-items: center;
+//         justify-content: center;
+//         z-index: 3;
+//         backdrop-filter: blur(4px);
+//         border: 1px solid rgba(255, 255, 255, 0.2);
+
+//         @media (max-width: 571px) {
+//           top: 30px;
+//           left: 30px;
+//           width: 50px;
+//           height: 50px;
+//         }
+
+//         img {
+//           width: 55%;
+//           height: 55%;
+//           object-fit: contain;
+//           filter: brightness(0) invert(1); // Forces icons to pure clean white
+//         }
+//       }
+
+//       .card-content {
+//         position: relative;
+//         z-index: 2;
+//         color: #fff;
+//         width: 100%;
+//         text-align: left;
+
+
+//     //          position: relative;
+//     //     z-index: 2;
+//     //     color: #fff;
+//     //     width: 88%;
+//     // bottom: -35px;
+//     // left: 71px;
+
+//       @media (max-width: 571px) {
+//           width: 74%;
+//     position: relative;
+//     bottom: 44px;
+//     left: 137px;
+//     text-align: left;
+
+//       }
+
+//          @media (max-width: 540px) {
+//              width: 65%;
+
+//           }
+
+
+//                @media (max-width: 418px) {
+//                     left: 121px;
+
+//           }
+
+//                     @media (max-width: 372px) {
+//                     left: 109px;
+
+//           }
+
+//                         @media (max-width: 364px) {
+//                     left: 101px;
+//                     width: 69%;
+
+
+//           }
+
+
+
+
+
+//         h3 {
+//           font-size: 1.5rem;
+//           font-weight: 600;
+//           margin-bottom: 12px;
+//           line-height: 1.3;
+//         }
+
+//         p {
+//           font-size: 0.95rem;
+//           line-height: 1.6;
+//           font-weight: 300;
+//           opacity: 0.9;
+//           max-width: 440px;
+//           margin: 0;
+//         }
+//       }
+
+//       /* Background Number Placement Logic */
+//       .number-bg {
+//         position: absolute;
+//         // bottom: -25px; 
+//         // left: 20px;   
+//         // width: 150px;  
+//         // z-index: 1;
+//         pointer-events: none;
+
+//         bottom: -3px; // Pushes half the number below the card edge
+//         left: 28px;   // Pushes half the number to the left of the card edge
+//         width: 162px;  // Adjust size to match screenshot
+//         // opacity: 0.4;  // Transparent look from design
+//         z-index: 1;
+
+
+
+//         @media (max-width: 571px) {
+//           // width: 110px;
+//           // bottom: -15px;
+//                         width: 117px;
+//     // bottom: -2px;
+//     left: 24px;
+
+
+//           // left: auto;
+//           right: 20px; // Pivot to bottom-right corner on mobile setups to stay clear of top-left icons
+//         }
+
+//         img {
+//           width: 100%;
+//           height: auto;
+//           display: block;
+//           filter: brightness(0) invert(1); 
+//         }
+//       }
+//     }
+//   }
+
+//   // Clear Layout Handling on Tablets & Mobile Braking Points
+//   @media (max-width: 1024px) {
+//     .clients-grid {
+//       grid-template-columns: 1fr;
+//       gap: 24px;
+      
+//       .client-card {
+//         border-radius: 40px;
+//       }
+//     }
+//   }
+
+//   @media (max-width: 600px) {
+//     .for-clients-section {
+//       padding: 60px 4%;
+//     }
+    
+//     .client-card {
+//       min-height: auto;
+//     }
+//   }
+// }
+
+
+.for-clients-section {
+  padding: 100px 5%;
+  background-color: #fff;
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+
+  .container {
+    max-width: 1200px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .section-header {
+    margin-bottom: 60px;
+    
+    .title-badge {
+      border: 1.5px solid #2b8c82;
+      color: #2b8c82;
+      padding: 10px 40px;
+      border-radius: 15px;
+      font-size: 1.8rem;
+      font-weight: 500;
+
+      @media (max-width: 567px) {
+        font-size: 1.2rem;
+        border-radius: 11px;
+        padding: 10px 18px;
+      }
+
+      @media (max-width: 400px) {
+        font-size: 1rem;
+        border-radius: 9px;
+        padding: 9px 16px;
+      }
+    }
+  }
+
+  .clients-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    width: 100%;
+    perspective: 1200px;
+
+    .client-card {
+      position: relative;
+      background: linear-gradient(135deg, #328f84 0%, #247a70 100%);
+      padding: 60px 50px 80px 140px; 
+      border-radius: 50px;
+      min-height: 325px;
+      display: flex;
+      align-items: center;
+      overflow: hidden; 
+      box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+      will-change: transform, opacity;
+
+      @media (max-width: 571px) {
+        padding: 68px 30px 40px !important;
+        min-height: 283px;
+      }
+
+      .card-icon-wrapper {
+        position: absolute;
+        top: 35px;
+        left: 45px;
+        width: 55px;
+        height: 55px;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.12);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        z-index: 3;
+        backdrop-filter: blur(4px);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+
+        @media (max-width: 571px) {
+          top: 30px;
+          left: 30px;
+          width: 50px;
+          height: 50px;
+        }
+
+        img {
+          width: 55%;
+          height: 55%;
+          object-fit: contain;
+          filter: brightness(0) invert(1);
+        }
+      }
+
+      .card-content {
+        position: relative;
+        z-index: 2;
+        color: #fff;
+        width: 100%;
+        text-align: left;
+
+        @media (max-width: 571px) {
+          width: 74%;
+          position: relative;
+          bottom: 44px;
+          left: 137px;
+          text-align: left;
+        }
+
+        @media (max-width: 540px) {
+          width: 65%;
+        }
+
+        @media (max-width: 418px) {
+          left: 121px;
+        }
+
+        @media (max-width: 372px) {
+          left: 109px;
+        }
+
+        @media (max-width: 364px) {
+          left: 101px;
+          width: 69%;
+        }
+
+        // h3 {
+        //   font-size: 1.5rem;
+        //   font-weight: 600;
+        //   margin-bottom: 12px;
+        //   line-height: 1.3;
+        //   // white-space: nowrap; /* Prevents text layout shifting while typing */
+        // }
+
+        // Replace your previous h3 rule block with this layout logic:
+        h3.client-card-title {
+          font-size: 1.5rem;
+          font-weight: 600;
+          margin-bottom: 12px;
+          line-height: 1.3;
+          position: relative;
+          display: block;
+          word-wrap: break-word; // Allows natural wrapping on tiny screens
+
+          &.typewriter-container {
+            .ghost-text {
+              opacity: 0;
+              pointer-events: none;
+              user-select: none;
+              display: block;
+            }
+
+            .typing-text {
+              position: absolute;
+              top: 0;
+              left: 0;
+              width: 100%;
+              height: 100%;
+              display: block;
+            }
+          }
+        }
+
+        
+
+        p {
+          font-size: 0.95rem;
+          line-height: 1.6;
+          font-weight: 300;
+          opacity: 0.9;
+          max-width: 440px;
+          margin: 0;
+        }
+      }
+
+      .number-bg {
+        position: absolute;
+        pointer-events: none;
+        bottom: -3px; 
+        left: 28px;   
+        width: 162px;  
+        z-index: 1;
+
+        @media (max-width: 571px) {
+          width: 117px;
+          left: 24px;
+          right: 20px; 
+        }
+
+        img {
+          width: 100%;
+          height: auto;
+          display: block;
+          filter: brightness(0) invert(1); 
+        }
+      }
+    }
+  }
+
+  @media (max-width: 1024px) {
+    .clients-grid {
+      grid-template-columns: 1fr;
+      gap: 24px;
+      
+      .client-card {
+        border-radius: 40px;
+      }
+    }
+  }
+
+  @media (max-width: 600px) {
+    .for-clients-section {
+      padding: 60px 4%;
+    }
+    
+    .client-card {
+      min-height: auto;
+    }
+  }
+}
